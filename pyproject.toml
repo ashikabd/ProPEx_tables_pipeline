@@ -1,0 +1,3 @@
+[tool.pytest.ini_options]
+testpaths = ["propex_tests"]
+addopts = "-v --tb=short"

@@ -1,0 +1,3 @@
+Gene,StarAllele,ActivityScore,Function,GRCh37Core,GRCh37Tag,GRCh38Core,GRCh38Tag,SV,_change_type
+CFTR,R117H,N/A,ivacaftor responsive,7-117188684,N/A,7-117548630,N/A,FALSE,updated
+RYR1,c.12553G>A,N/A,Normal function,N/A,N/A,19-38561383,N/A,FALSE,updated

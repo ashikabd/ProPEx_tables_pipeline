@@ -1,0 +1,81 @@
+Gene,Phenotype,Priority
+CFTR,ivacaftor non-responsive in CF patients,
+HLA-A,*31:01 negative,Routine/Low-Risk
+HLA-A,*31:01 positive,Priority/High-Risk
+CYP2D6,Ultrarapid Metabolizer,Abnormal/Priority/High Risk
+CYP2D6,Normal Metabolizer,Normal/Routine/ Low Risk
+CYP2B6,Poor Metabolizer,Abnormal/Priority/High Risk
+CYP2B6,Indeterminate,none
+CYP2B6,Normal Metabolizer,Normal/Routine/Low Risk
+CYP2B6,Rapid Metabolizer,Normal/Routine/Low Risk
+HLA-B,*15:02 negative,Routine/Low-Risk
+HLA-B,*15:02 positive,Priority/High-Risk
+HLA-B,*57:01 negative,Normal/Routine/Low Risk
+HLA-B,*57:01 positive,Abnormal/Priority/High Risk
+HLA-B,*58:01 negative,Normal/Routine/Low Risk
+HLA-B,*58:01 positive,Abnormal/Priority/High Risk
+CYP2B6,Ultrarapid Metabolizer,Normal/Routine/Low Risk
+CYP2D6,Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Poor Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Indeterminate,none
+CYP2C19,Likely Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Rapid Metabolizer,Abnormal/Priority/High Risk
+CYP2B6,Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Normal Metabolizer,Normal/Routine/Low Risk
+TPMT,Possible Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2C9,Poor Metabolizer,Abnormal/Priority/High Risk
+CYP2C9,Indeterminate,none
+CYP2C19,Ultrarapid Metabolizer,Abnormal/Priority/High Risk
+CYP2C19,Likely Poor Metabolizer,Abnormal/Priority/High Risk
+CYP2C9,Normal Metabolizer,Normal/Routine/Low Risk
+CYP2C9,Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP2D6,Indeterminate,none
+CYP3A5,Normal Metabolizer,Abnormal/Priority/High Risk
+CYP3A5,Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP3A5,Poor Metabolizer,Normal/Routine/Low Risk
+CYP3A5,Possible Intermediate Metabolizer,Abnormal/Priority/High Risk
+CYP3A5,Indeterminate,none
+DPYD,Normal Metabolizer,Normal/Routine/Low Risk
+DPYD,Intermediate Metabolizer,Abnormal/Priority/High Risk
+DPYD,Poor Metabolizer,Abnormal/Priority/High Risk
+G6PD,Deficient,Abnormal/Priority/High Risk
+G6PD,Deficient with CNSHA,Abnormal/Priority/High Risk
+G6PD,Indeterminate,Abnormal/Priority/High Risk
+G6PD,Normal,Normal Risk
+G6PD,Variable,Abnormal/Priority/High Risk
+MT-RNR1,increased risk of aminoglycoside-induced hearing loss,Abnormal/Priority/High Risk
+MT-RNR1,normal risk of aminoglycoside-induced hearing loss,Normal/Routine/Low Risk
+MT-RNR1,uncertain risk of aminoglycoside-induced hearing loss,Normal/Routine/Low Risk
+NAT2,Poor Metabolizer,Priority/High Risk
+NAT2,Intermediate Metabolizer,Priority/High Risk
+NAT2,Rapid Metabolizer,Priority/High Risk
+NAT2,Indeterminate,none
+NUDT15,Normal Metabolizer,Normal/Routine/Low Risk
+NUDT15,Intermediate Metabolizer,Abnormal/Priority/High Risk
+NUDT15,Possible Intermediate Metabolizer,Abnormal/Priority/High Risk
+NUDT15,Poor Metabolizer,Abnormal/Priority/High Risk
+NUDT15,Indeterminate,Abnormal/Priority/High Risk
+RYR1,Malignant Hyperthermia Susceptibility,Abnormal/Priority/High Risk
+RYR1,Uncertain Susceptibility,Normal Risk
+SLCO1B1,Possible Decreased Function,Abnormal/Priority/High Risk
+SLCO1B1,Decreased Function,Abnormal/Priority/High Risk
+SLCO1B1,Increased Function,Normal/Routine/Low Risk
+SLCO1B1,Indeterminate,none
+SLCO1B1,Normal Function,Normal/Routine/Low Risk
+SLCO1B1,Poor Function,Abnormal/Priority/High Risk
+ABCG2,Normal Function,Normal/Routine/Low Risk
+TPMT,Intermediate Metabolizer,Abnormal/Priority/High Risk
+ABCG2,Decreased Function,Abnormal/Priority/High Risk
+TPMT,Indeterminate,Abnormal/Priority/High Risk
+TPMT,Normal Metabolizer,Normal/Routine/Low Risk
+TPMT,Poor Metabolizer,Abnormal/Priority/High Risk
+ABCG2,Poor Function,Abnormal/Priority/High Risk
+CACNA1S,Malignant Hyperthermia Susceptibility,Abnormal/Priority/High Risk
+CACNA1S,Uncertain Susceptibility,Normal Risk
+UGT1A1,Indeterminate,none
+UGT1A1,Intermediate Metabolizer,Normal/Routine/Low Risk
+UGT1A1,Normal Metabolizer,Normal/Routine/Low Risk
+UGT1A1,Poor Metabolizer,Abnormal/Priority/High Risk
+CFTR,ivacaftor responsive in CF patients,
+CYP2D6,Poor Metabolizer,Abnormal/Priority/High Risk

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+.env
+
+# Pipeline outputs: regenerated on every run
+propex_output/archive/
+# Contains the reviewer's email address
+propex_output/run_manifest.json
