@@ -2,7 +2,7 @@
 
 Automates ingestion and processing of pharmacogenomics data from CPIC, PharmVar and ClinVar. It builds four tables (allele, gene, diplotype, phenotype), diffs them against the previous run, and writes CSV and XLSX outputs.
 
-**Only CPIC, PharmVar and ClinVar APIs are permitted as data sources.** The one exception is the local `legacy/` fallback, which only fills cells that are still N/A. Its sign-off status: _<add name/date>_.
+**Only CPIC, PharmVar and ClinVar APIs are permitted as data sources.** The one exception is the local `legacy/` fallback, which only fills cells that are still N/A.
 
 ## Setup
 
